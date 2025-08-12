@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Özbudak Mobilya - Hakkımızda</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        nav {
+            background-color: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+        nav a {
+            color: #2c3e50;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+            padding: 10px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #3498db;
+            color: white;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .page-title {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        .page-subtitle {
+            text-align: center;
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 50px;
+        }
+        .about-section {
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .about-section h2 {
+            color: #2c3e50;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .about-section p {
+            color: #666;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 30px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #3498db;
+        }
+        .stat-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        .stat-label {
+            color: #2c3e50;
+            font-weight: 500;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .value-item {
+            background-color: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .value-item:hover {
+            transform: translateY(-5px);
+        }
+        .value-item h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        .value-item p {
+            color: #666;
+        }
+        .team-section {
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .team-member {
+            text-align: center;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 10px;
+        }
+        .team-member h4 {
+            color: #2c3e50;
+            margin: 15px 0 5px 0;
+        }
+        .team-member p {
+            color: #666;
+            margin: 0;
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 60px;
+        }
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Özbudak Mobilya</h1>
+        <p>Gücünü müşterisinden alan mobilyalar!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Anasayfa</a></li>
+            <li><a href="urunler.html">Ürünler</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Hakkımızda</h1>
+        <p class="page-subtitle">Özbudak Mobilya'nın hikayesi ve değerleri</p>
+
+        <div class="about-section">
+            <h2>Hikayemiz</h2>
+            <p>Özbudak Mobilya, 1995 yılında küçük bir atölyede başladığımız yolculuğumuzda, bugün Türkiye'nin önde gelen mobilya üreticilerinden biri haline geldik. Müşteri memnuniyetini her zaman ön planda tutarak, kaliteli ve şık mobilyalar üretmeye devam ediyoruz.</p>
+            
+            <p>Yılların deneyimi ve sürekli gelişen teknoloji ile birleştirdiğimiz geleneksel el sanatları, mobilyalarımıza benzersiz bir karakter kazandırıyor. Her ürünümüz, titizlikle seçilmiş malzemeler ve uzman işçiliği ile üretiliyor.</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">25+</div>
+                <div class="stat-label">Yıllık Deneyim</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">1000+</div>
+                <div class="stat-label">Mutlu Müşteri</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Ürün Çeşidi</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50+</div>
+                <div class="stat-label">Uzman Personel</div>
+            </div>
+        </div>
+
+        <div class="about-section">
+            <h2>Değerlerimiz</h2>
+            <div class="values-grid">
+                <div class="value-item">
+                    <h3>🎯 Kalite</h3>
+                    <p>En yüksek kalite standartlarında üretim yaparak, müşterilerimize uzun ömürlü mobilyalar sunuyoruz.</p>
+                </div>
+                <div class="value-item">
+                    <h3>💡 İnovasyon</h3>
+                    <p>Sürekli gelişen tasarım trendlerini takip ederek, modern ve fonksiyonel ürünler geliştiriyoruz.</p>
+                </div>
+                <div class="value-item">
+                    <h3>🤝 Müşteri Odaklılık</h3>
+                    <p>Müşteri memnuniyetini her zaman ön planda tutarak, kişiselleştirilmiş çözümler sunuyoruz.</p>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="team-section">
+            <h2>Ekibimiz</h2>
+            <p>Deneyimli ve uzman ekibimiz ile müşterilerimize en iyi hizmeti sunmaya çalışıyoruz. Her bir üyemiz, kendi alanında uzmanlaşmış ve sürekli kendini geliştiren profesyonellerden oluşuyor.</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <h4>Said Özbudak</h4>
+                    <p>Kurucu & CEO</p>
+                </div>
+                <div class="team-member">
+                    <h4>Cem Yılmaz</h4>
+                    <p>Tasarım Müdürü</p>
+                </div>
+                <div class="team-member">
+                    <h4>Elon Musk</h4>
+                    <p>Üretim Müdürü</p>
+                </div>
+                <div class="team-member">
+                    <h4>Özlem Gürses</h4>
+                    <p>Müşteri İlişkileri</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Özbudak Mobilya. Tüm hakları saklıdır.</p>
+    </footer>
+</body>
+</html> 
